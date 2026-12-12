@@ -1,0 +1,39 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "features": 16,
+  "rounds": 10,
+  "population": 8,
+  "elite": 2,
+  "modes": [
+    "adaptive",
+    "frozen",
+    "shuffled"
+  ],
+  "hidden": 32,
+  "epochs": 8,
+  "batch": 256,
+  "rate": 0.01,
+  "sha256": {
+    "choices.json": "f91d60ee433a8babb186e82bad2ede760342f686f949d87d2e9cfd6c15be7aa6",
+    "trace.jsonl": "5d8e2ab8b07ffa398a47e10bc489503ccdfd5895c49eb342f69cf5c62a219fe9",
+    "rounds.csv": "91819079f7682a034adfe62f73851f8511b47fe513132eb68da4da0c22bff49c"
+  },
+  "code_lf_sha256": {
+    "controller.py": "e7e08d519ea7717e795f9e100ae26d5bca0ab5716c175655cfd6810cbd490a73",
+    "model.py": "a136a8c9d886e97b1db52685ee85f91c289847cfed227b152156d4b728ef2e73",
+    "run.py": "17a9ce00a01d859a2957059a9edd811d319081c1721356b7258e5b6dac0bfea2"
+  }
+}
