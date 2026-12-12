@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="456" viewBox="0 0 1100 456" role="img">
+<title>验证准确率随迭代轮次的变化</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="20" y="33" fill="#1c3042" font-size="21" font-weight="400" text-anchor="start">验证准确率（10 个种子的均值）</text>
+<polyline points="660.00,25.00 712.00,25.00" fill="none" stroke="#00796d" stroke-width="3.5"/>
+<circle cx="660.00" cy="25.00" r="5" fill="#00796d"/>
+<circle cx="712.00" cy="25.00" r="5" fill="#00796d"/>
+<text x="730" y="32" fill="#1c3042" font-size="21" font-weight="400" text-anchor="start">自适应采样</text>
+<polyline points="875.00,25.00 927.00,25.00" fill="none" stroke="#1c3042" stroke-width="3.5" stroke-dasharray="10 6"/>
+<rect x="870.00" y="20.00" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="922.00" y="20.00" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<text x="945" y="32" fill="#1c3042" font-size="21" font-weight="400" text-anchor="start">冻结采样</text>
+<text x="302" y="79" fill="#1c3042" font-size="24" font-weight="700" text-anchor="middle">当轮候选的平均准确率</text>
+<path d="M92,376.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="78" y="383.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">75%</text>
+<path d="M92,308.50h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="78" y="315.5" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">80%</text>
+<path d="M92,241.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="78" y="248.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">85%</text>
+<path d="M92,173.50h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="78" y="180.5" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">90%</text>
+<path d="M92,106.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="78" y="113.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">95%</text>
+<text x="92.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">1</text>
+<text x="138.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">2</text>
+<text x="185.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">3</text>
+<text x="232.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">4</text>
+<text x="278.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">5</text>
+<text x="325.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">6</text>
+<text x="372.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">7</text>
+<text x="418.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">8</text>
+<text x="465.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">9</text>
+<text x="512.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">10</text>
+<text x="302" y="441" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">迭代轮次</text>
+<polyline points="92.00,325.26 138.67,306.27 185.33,284.70 232.00,257.68 278.67,248.01 325.33,236.95 372.00,225.83 418.67,223.57 465.33,224.52 512.00,217.58" fill="none" stroke="#00796d" stroke-width="3.5"/>
+<circle cx="92.00" cy="325.26" r="5" fill="#00796d"/>
+<circle cx="138.67" cy="306.27" r="5" fill="#00796d"/>
+<circle cx="185.33" cy="284.70" r="5" fill="#00796d"/>
+<circle cx="232.00" cy="257.68" r="5" fill="#00796d"/>
+<circle cx="278.67" cy="248.01" r="5" fill="#00796d"/>
+<circle cx="325.33" cy="236.95" r="5" fill="#00796d"/>
+<circle cx="372.00" cy="225.83" r="5" fill="#00796d"/>
+<circle cx="418.67" cy="223.57" r="5" fill="#00796d"/>
+<circle cx="465.33" cy="224.52" r="5" fill="#00796d"/>
+<circle cx="512.00" cy="217.58" r="5" fill="#00796d"/>
+<polyline points="92.00,325.26 138.67,331.06 185.33,339.29 232.00,329.31 278.67,338.56 325.33,347.05 372.00,325.42 418.67,352.69 465.33,323.50 512.00,326.83" fill="none" stroke="#1c3042" stroke-width="3.5" stroke-dasharray="10 6"/>
+<rect x="87.00" y="320.26" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="133.67" y="326.06" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="180.33" y="334.29" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="227.00" y="324.31" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="273.67" y="333.56" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="320.33" y="342.05" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="367.00" y="320.42" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="413.67" y="347.69" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="460.33" y="318.50" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="507.00" y="321.83" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<text x="852" y="79" fill="#1c3042" font-size="24" font-weight="700" text-anchor="middle">截至当轮的最高准确率</text>
+<path d="M642,376.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="628" y="383.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">75%</text>
+<path d="M642,308.50h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="628" y="315.5" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">80%</text>
+<path d="M642,241.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="628" y="248.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">85%</text>
+<path d="M642,173.50h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="628" y="180.5" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">90%</text>
+<path d="M642,106.00h420" stroke="#cbd5df" stroke-width="1.5"/>
+<text x="628" y="113.0" fill="#1c3042" font-size="19" font-weight="400" text-anchor="end">95%</text>
+<text x="642.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">1</text>
+<text x="688.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">2</text>
+<text x="735.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">3</text>
+<text x="782.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">4</text>
+<text x="828.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">5</text>
+<text x="875.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">6</text>
+<text x="922.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">7</text>
+<text x="968.67" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">8</text>
+<text x="1015.33" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">9</text>
+<text x="1062.0" y="406" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">10</text>
+<text x="852" y="441" fill="#1c3042" font-size="20" font-weight="400" text-anchor="middle">迭代轮次</text>
+<polyline points="642.00,233.66 688.67,219.86 735.33,209.95 782.00,188.01 828.67,179.34 875.33,172.44 922.00,163.41 968.67,160.94 1015.33,157.58 1062.00,155.98" fill="none" stroke="#00796d" stroke-width="3.5"/>
+<circle cx="642.00" cy="233.66" r="5" fill="#00796d"/>
+<circle cx="688.67" cy="219.86" r="5" fill="#00796d"/>
+<circle cx="735.33" cy="209.95" r="5" fill="#00796d"/>
+<circle cx="782.00" cy="188.01" r="5" fill="#00796d"/>
+<circle cx="828.67" cy="179.34" r="5" fill="#00796d"/>
+<circle cx="875.33" cy="172.44" r="5" fill="#00796d"/>
+<circle cx="922.00" cy="163.41" r="5" fill="#00796d"/>
+<circle cx="968.67" cy="160.94" r="5" fill="#00796d"/>
+<circle cx="1015.33" cy="157.58" r="5" fill="#00796d"/>
+<circle cx="1062.00" cy="155.98" r="5" fill="#00796d"/>
+<polyline points="642.00,233.66 688.67,231.00 735.33,221.98 782.00,218.44 828.67,213.31 875.33,211.54 922.00,211.01 968.67,208.00 1015.33,201.99 1062.00,200.92" fill="none" stroke="#1c3042" stroke-width="3.5" stroke-dasharray="10 6"/>
+<rect x="637.00" y="228.66" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="683.67" y="226.00" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="730.33" y="216.98" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="777.00" y="213.44" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="823.67" y="208.31" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="870.33" y="206.54" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="917.00" y="206.01" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="963.67" y="203.00" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="1010.33" y="196.99" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+<rect x="1057.00" y="195.92" width="10" height="10" fill="white" stroke="#1c3042" stroke-width="3"/>
+</g>
+</svg>
