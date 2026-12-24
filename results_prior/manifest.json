@@ -1,0 +1,44 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "config": {
+    "methods": [
+      "uniform_frozen",
+      "uniform_adaptive",
+      "prior_frozen",
+      "prior_adaptive"
+    ],
+    "features": 16,
+    "rounds": 10,
+    "population": 8,
+    "elite": 2,
+    "hidden": 32,
+    "epochs": 8,
+    "batch": 256,
+    "rate": 0.01,
+    "prior": "0.5 * K / D + 0.5 * train_anova_top_k_indicator"
+  },
+  "code_lf_sha256": {
+    "controller.py": "e7e08d519ea7717e795f9e100ae26d5bca0ab5716c175655cfd6810cbd490a73",
+    "model.py": "a136a8c9d886e97b1db52685ee85f91c289847cfed227b152156d4b728ef2e73",
+    "run.py": "17a9ce00a01d859a2957059a9edd811d319081c1721356b7258e5b6dac0bfea2",
+    "prior.py": "ef9ebad619b91ab96d510a5f0063728cc59d41260f9448dd55de2527b69274c2"
+  },
+  "sha256": {
+    "choices.json": "1111793371b60195998fd6896d3cf15f94b9badde25a7a822e2dec2cedf16d43",
+    "trace.jsonl": "6dc3fc58424358d3a80775ad61a696f4a5c9905c2f7a4e8392a52247c003f0e5",
+    "rounds.csv": "31abbe62a91eab0c95514c72e5d8985815ffc757721a8e6bbd8b07d3e9f57afd"
+  }
+}
