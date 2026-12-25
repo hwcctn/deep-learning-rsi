@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488" role="img" aria-labelledby="title desc">
+  <title id="title">三种采样策略发现异或信号对的过程</title>
+  <desc id="desc">左图按种子统计至当轮至少命中过一次的比例。右图以当轮全部新候选为分母。方块虚线表示冻结，圆点实线表示自适应，三角点线表示混合。</desc>
+  <rect width="960" height="488" fill="white" />
+  <g fill="black" font-size="26" font-family="Times New Roman, SimSun, 宋体, Noto Serif CJK SC, serif">
+    <polyline points="160.00,24.00 230.00,24.00" stroke="black" fill="none" stroke-width="2.6" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="190.5" y="19.5" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <text x="243" y="33" text-anchor="start">冻结</text>
+    <polyline points="395.00,24.00 465.00,24.00" stroke="black" fill="none" stroke-width="2.6" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="430" cy="24" r="5" />
+    <text x="478" y="33" text-anchor="start">自适应</text>
+    <polyline points="656.00,24.00 726.00,24.00" stroke="black" fill="none" stroke-width="2.6" stroke-dasharray="0.7 6" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="691,18 696,28 686,28" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <text x="739" y="33" text-anchor="start">混合</text>
+    <text x="270.0" y="79" text-anchor="middle">截至当轮已命中的种子占比</text>
+    <polyline points="85.00,105.00 85.00,366.00 455.00,366.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="78.00,352.00 85.00,352.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="360.0" text-anchor="end">0%</text>
+    <polyline points="78.00,303.60 85.00,303.60" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="311.6" text-anchor="end">20%</text>
+    <polyline points="78.00,255.20 85.00,255.20" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="263.2" text-anchor="end">40%</text>
+    <polyline points="78.00,206.80 85.00,206.80" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="214.8" text-anchor="end">60%</text>
+    <polyline points="78.00,158.40 85.00,158.40" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="166.4" text-anchor="end">80%</text>
+    <polyline points="78.00,110.00 85.00,110.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="73" y="118.0" text-anchor="end">100%</text>
+    <polyline points="107.00,366.00 107.00,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="107.0" y="397" text-anchor="middle">1</text>
+    <polyline points="143.22,366.00 143.22,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="143.22" y="397" text-anchor="middle">2</text>
+    <polyline points="179.44,366.00 179.44,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="179.44" y="397" text-anchor="middle">3</text>
+    <polyline points="215.67,366.00 215.67,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="215.67" y="397" text-anchor="middle">4</text>
+    <polyline points="251.89,366.00 251.89,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="251.89" y="397" text-anchor="middle">5</text>
+    <polyline points="288.11,366.00 288.11,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="288.11" y="397" text-anchor="middle">6</text>
+    <polyline points="324.33,366.00 324.33,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="324.33" y="397" text-anchor="middle">7</text>
+    <polyline points="360.56,366.00 360.56,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="360.56" y="397" text-anchor="middle">8</text>
+    <polyline points="396.78,366.00 396.78,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="396.78" y="397" text-anchor="middle">9</text>
+    <polyline points="433.00,366.00 433.00,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="433.0" y="397" text-anchor="middle">10</text>
+    <text x="270.0" y="433" text-anchor="middle">迭代轮次</text>
+    <polyline points="107.00,274.56 143.22,206.80 179.44,172.92 215.67,158.40 251.89,143.88 288.11,139.04 324.33,124.52 360.56,119.68 396.78,119.68 433.00,119.68" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="107.00,274.56 143.22,211.64 179.44,197.12 215.67,187.44 251.89,177.76 288.11,168.08 324.33,158.40 360.56,153.56 396.78,153.56 433.00,153.56" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="107.00,274.56 143.22,211.64 179.44,182.60 215.67,158.40 251.89,153.56 288.11,139.04 324.33,119.68 360.56,114.84 396.78,114.84 433.00,114.84" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="0.7 6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="107.00,274.56 95.00,274.56" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="90.5" y="270.06" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="107.0" cy="274.56" r="5" />
+    <polyline points="107.00,274.56 119.00,274.56" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="119.0,268.56 124.0,278.56 114.0,278.56" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="143.22,206.80 131.22,206.80" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="126.72" y="202.3" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="143.22" cy="211.64" r="5" />
+    <polyline points="143.22,211.64 155.22,211.64" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="155.22,205.64 160.22,215.64 150.22,215.64" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="179.44,172.92 172.44,172.92" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="167.94" y="168.42" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="179.44" cy="197.12" r="5" />
+    <polyline points="179.44,182.60 186.44,182.60" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="186.44,176.6 191.44,186.6 181.44,186.6" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="215.67,158.40 208.67,158.40" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="204.17" y="153.9" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="215.67" cy="187.44" r="5" />
+    <polyline points="215.67,158.40 222.67,158.40" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="222.67,152.4 227.67,162.4 217.67,162.4" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="251.89,143.88 244.89,143.88" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="240.39" y="139.38" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="251.89" cy="177.76" r="5" />
+    <polyline points="251.89,153.56 258.89,153.56" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="258.89,147.56 263.89,157.56 253.89,157.56" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="288.11,139.04 281.11,139.04" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="276.61" y="134.54" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="288.11" cy="168.08" r="5" />
+    <polyline points="288.11,139.04 295.11,139.04" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="295.11,133.04 300.11,143.04 290.11,143.04" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="324.33,124.52 317.33,124.52" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="312.83" y="120.02" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="324.33" cy="158.4" r="5" />
+    <polyline points="324.33,119.68 331.33,119.68" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="331.33,113.68 336.33,123.68 326.33,123.68" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="360.56,119.68 353.56,119.68" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="349.06" y="115.18" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="360.56" cy="153.56" r="5" />
+    <polyline points="360.56,114.84 367.56,114.84" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="367.56,108.84 372.56,118.84 362.56,118.84" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="396.78,119.68 389.78,119.68" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="385.28" y="115.18" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="396.78" cy="153.56" r="5" />
+    <polyline points="396.78,114.84 403.78,114.84" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="403.78,108.84 408.78,118.84 398.78,118.84" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="433.00,119.68 426.00,119.68" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="421.5" y="115.18" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="433.0" cy="153.56" r="5" />
+    <polyline points="433.00,114.84 440.00,114.84" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="440.0,108.84 445.0,118.84 435.0,118.84" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <text x="752.0" y="79" text-anchor="middle">当轮新候选的命中比例</text>
+    <polyline points="567.00,105.00 567.00,366.00 937.00,366.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="560.00,352.00 567.00,352.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="360.0" text-anchor="end">0%</text>
+    <polyline points="560.00,303.60 567.00,303.60" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="311.6" text-anchor="end">10%</text>
+    <polyline points="560.00,255.20 567.00,255.20" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="263.2" text-anchor="end">20%</text>
+    <polyline points="560.00,206.80 567.00,206.80" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="214.8" text-anchor="end">30%</text>
+    <polyline points="560.00,158.40 567.00,158.40" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="166.4" text-anchor="end">40%</text>
+    <polyline points="560.00,110.00 567.00,110.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="555" y="118.0" text-anchor="end">50%</text>
+    <polyline points="589.00,366.00 589.00,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="589.0" y="397" text-anchor="middle">1</text>
+    <polyline points="625.22,366.00 625.22,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="625.22" y="397" text-anchor="middle">2</text>
+    <polyline points="661.44,366.00 661.44,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="661.44" y="397" text-anchor="middle">3</text>
+    <polyline points="697.67,366.00 697.67,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="697.67" y="397" text-anchor="middle">4</text>
+    <polyline points="733.89,366.00 733.89,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="733.89" y="397" text-anchor="middle">5</text>
+    <polyline points="770.11,366.00 770.11,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="770.11" y="397" text-anchor="middle">6</text>
+    <polyline points="806.33,366.00 806.33,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="806.33" y="397" text-anchor="middle">7</text>
+    <polyline points="842.56,366.00 842.56,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="842.56" y="397" text-anchor="middle">8</text>
+    <polyline points="878.78,366.00 878.78,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="878.78" y="397" text-anchor="middle">9</text>
+    <polyline points="915.00,366.00 915.00,372.00" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="915.0" y="397" text-anchor="middle">10</text>
+    <text x="752.0" y="433" text-anchor="middle">迭代轮次</text>
+    <polyline points="589.00,329.01 625.22,325.38 661.44,319.33 697.67,320.54 733.89,325.38 770.11,320.54 806.33,303.60 842.56,332.64 878.78,321.75 915.00,322.96" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="9 6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="589.00,329.01 625.22,303.60 661.44,285.45 697.67,250.36 733.89,210.43 770.11,197.12 806.33,153.56 842.56,172.92 878.78,155.98 915.00,134.20" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="589.00,329.01 625.22,313.28 661.44,303.60 697.67,292.71 733.89,296.34 770.11,278.19 806.33,258.83 842.56,270.93 878.78,255.20 915.00,244.31" stroke="black" fill="none" stroke-width="2.5" stroke-dasharray="0.7 6" stroke-linecap="round" stroke-linejoin="round" />
+    <polyline points="589.00,329.01 577.00,329.01" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="572.5" y="324.51" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="589.0" cy="329.01" r="5" />
+    <polyline points="589.00,329.01 601.00,329.01" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="601.0,323.01 606.0,333.01 596.0,333.01" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <polyline points="625.22,325.38 613.22,325.38" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="608.72" y="320.88" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="625.22" cy="303.6" r="5" />
+    <polyline points="625.22,313.28 637.22,313.28" stroke="black" fill="none" stroke-width="1.8" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon points="637.22,307.28 642.22,317.28 632.22,317.28" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="656.94" y="314.83" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="661.44" cy="285.45" r="5" />
+    <polygon points="661.44,297.6 666.44,307.6 656.44,307.6" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="693.17" y="316.04" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="697.67" cy="250.36" r="5" />
+    <polygon points="697.67,286.71 702.67,296.71 692.67,296.71" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="729.39" y="320.88" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="733.89" cy="210.43" r="5" />
+    <polygon points="733.89,290.34 738.89,300.34 728.89,300.34" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="765.61" y="316.04" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="770.11" cy="197.12" r="5" />
+    <polygon points="770.11,272.19 775.11,282.19 765.11,282.19" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="801.83" y="299.1" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="806.33" cy="153.56" r="5" />
+    <polygon points="806.33,252.82999999999998 811.33,262.83 801.33,262.83" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="838.06" y="328.14" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="842.56" cy="172.92" r="5" />
+    <polygon points="842.56,264.93 847.56,274.93 837.56,274.93" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="874.28" y="317.25" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="878.78" cy="155.98" r="5" />
+    <polygon points="878.78,249.2 883.78,259.2 873.78,259.2" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <rect x="910.5" y="318.46" width="9" height="9" fill="white" stroke="black" stroke-width="2.2" />
+    <circle cx="915.0" cy="134.2" r="5" />
+    <polygon points="915.0,238.31 920.0,248.31 910.0,248.31" fill="white" stroke="black" stroke-width="2" stroke-linejoin="round" />
+    <text x="480" y="475" text-anchor="middle">命中指同时选中两个目标特征。相近标记横向错开，纵坐标保持原值。</text>
+  </g>
+</svg>
