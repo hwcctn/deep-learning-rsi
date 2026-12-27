@@ -1,0 +1,94 @@
+[
+  {
+    "batch": 1,
+    "seeds": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "policy": {
+      "n": 144,
+      "field": "overlap",
+      "threshold": 111,
+      "left": 0,
+      "right": 8,
+      "gain": 1745,
+      "constant": 0,
+      "constant_gain": 1404
+    }
+  },
+  {
+    "batch": 2,
+    "seeds": [
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115
+    ],
+    "policy": {
+      "n": 288,
+      "field": "best",
+      "threshold": 370,
+      "left": 8,
+      "right": 0,
+      "gain": 4142,
+      "constant": 4,
+      "constant_gain": 3234
+    }
+  },
+  {
+    "batch": 3,
+    "seeds": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ],
+    "policy": {
+      "n": 432,
+      "field": "best",
+      "threshold": 370,
+      "left": 8,
+      "right": 0,
+      "gain": 5695,
+      "constant": 8,
+      "constant_gain": 4342
+    }
+  },
+  {
+    "batch": 4,
+    "seeds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131
+    ],
+    "policy": {
+      "n": 576,
+      "field": "best",
+      "threshold": 365,
+      "left": 8,
+      "right": 0,
+      "gain": 7442,
+      "constant": 4,
+      "constant_gain": 5933
+    }
+  }
+]

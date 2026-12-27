@@ -1,0 +1,8 @@
+{
+  "script": "5a98546288cdc07860730e19e4b5e9e02e4d3c02c520038c8886d76d04d8d772",
+  "traces": {
+    "manifest.json": "355ac934f8e965a81a55241d5d50c94621cbc7676e0bada9be806c0a07d8c844",
+    "history/batch1.jsonl": "20e3b22a70f8d8277dca9d4b53fa6d9873d7a1b1d820e4ec425a7de732b8e081",
+    "history/batch2.jsonl": "9da776ca6fb051baa1aedb9c7da1b262d351f158e31309387c42fbd059b08015"
+  }
+}
