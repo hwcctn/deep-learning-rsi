@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="554" viewBox="0 0 960 554" role="img" aria-labelledby="title desc">
+  <title id="title">验证反馈变化对测试准确率的影响</title>
+  <desc id="desc">每个验证集大小下，从左至右分别是原计数、按比例和重新学习。同一种子下异或与九列多数表决等权平均，再对种子求均值。正值表示超过固定 4 次组。</desc>
+  <rect width="960" height="554" fill="white" />
+  <g fill="black" font-size="26" font-family="Times New Roman, SimSun, 宋体, Noto Serif CJK SC, serif">
+    <text x="480" y="33" text-anchor="middle">相对固定 4 次均匀抽样的测试准确率差（百分点）</text>
+    <text x="86" y="389" text-anchor="middle">验证集样本数</text>
+    <line x1="6" y1="405" x2="950" y2="405" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <circle cx="24" cy="429" r="7.5" />
+    <text x="47" y="438" text-anchor="start">原计数</text>
+    <rect x="17" y="465" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="47" y="481" text-anchor="start">按比例</text>
+    <polygon points="24,506 33,522 15,522" />
+    <text x="47" y="524" text-anchor="start">重新学习</text>
+    <line x1="6" y1="542" x2="950" y2="542" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <text x="357" y="79" text-anchor="middle">干净验证标签</text>
+    <line x1="177" y1="97" x2="177" y2="352" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="170" y1="336.0" x2="177" y2="336.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="177" y1="336.0" x2="537" y2="336.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <text x="163" y="344.0" text-anchor="end">−4</text>
+    <line x1="170" y1="280.0" x2="177" y2="280.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="177" y1="280.0" x2="537" y2="280.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <text x="163" y="288.0" text-anchor="end">−2</text>
+    <line x1="170" y1="224.0" x2="177" y2="224.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="177" y1="224.0" x2="537" y2="224.0" stroke="black" stroke-width="2.3" stroke-dasharray="none" />
+    <text x="163" y="232.0" text-anchor="end">0</text>
+    <line x1="170" y1="168.0" x2="177" y2="168.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="177" y1="168.0" x2="537" y2="168.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <text x="163" y="176.0" text-anchor="end">2</text>
+    <line x1="170" y1="112.0" x2="177" y2="112.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="177" y1="112.0" x2="537" y2="112.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <text x="163" y="120.0" text-anchor="end">4</text>
+    <text x="237" y="389" text-anchor="middle">128</text>
+    <line x1="212" y1="224.0" x2="212" y2="265.208" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="212" cy="265.208" r="7.5" />
+    <text x="237" y="438" text-anchor="middle">−1.47</text>
+    <line x1="237" y1="224.0" x2="237" y2="224.021" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="230" y="217.021" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="237" y="481" text-anchor="middle">−0.0008</text>
+    <line x1="262" y1="224.0" x2="262" y2="206.376" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="262,197.376 271,213.376 253,213.376" />
+    <text x="237" y="524" text-anchor="middle">+0.63</text>
+    <text x="357" y="389" text-anchor="middle">512</text>
+    <line x1="332" y1="224.0" x2="332" y2="192.64" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="332" cy="192.64" r="7.5" />
+    <text x="357" y="438" text-anchor="middle">+1.12</text>
+    <line x1="357" y1="224.0" x2="357" y2="192.64" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="350" y="185.64" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="357" y="481" text-anchor="middle">+1.12</text>
+    <line x1="382" y1="224.0" x2="382" y2="196.549" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="382,187.549 391,203.549 373,203.549" />
+    <text x="357" y="524" text-anchor="middle">+0.98</text>
+    <text x="477" y="389" text-anchor="middle">1024</text>
+    <line x1="452" y1="224.0" x2="452" y2="316.029" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="452" cy="316.029" r="7.5" />
+    <text x="477" y="438" text-anchor="middle">−3.29</text>
+    <line x1="477" y1="224.0" x2="477" y2="164.485" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="470" y="157.485" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="477" y="481" text-anchor="middle">+2.13</text>
+    <line x1="502" y1="224.0" x2="502" y2="165.168" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="502,156.168 511,172.168 493,172.168" />
+    <text x="477" y="524" text-anchor="middle">+2.10</text>
+    <text x="770" y="79" text-anchor="middle">验证标签以 20% 概率翻转</text>
+    <line x1="590" y1="97" x2="590" y2="352" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="583" y1="336.0" x2="590" y2="336.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="590" y1="336.0" x2="950" y2="336.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <line x1="583" y1="280.0" x2="590" y2="280.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="590" y1="280.0" x2="950" y2="280.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <line x1="583" y1="224.0" x2="590" y2="224.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="590" y1="224.0" x2="950" y2="224.0" stroke="black" stroke-width="2.3" stroke-dasharray="none" />
+    <line x1="583" y1="168.0" x2="590" y2="168.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="590" y1="168.0" x2="950" y2="168.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <line x1="583" y1="112.0" x2="590" y2="112.0" stroke="black" stroke-width="1.8" stroke-dasharray="none" />
+    <line x1="590" y1="112.0" x2="950" y2="112.0" stroke="black" stroke-width="0.9" stroke-dasharray="2 6" />
+    <text x="650" y="389" text-anchor="middle">128</text>
+    <line x1="625" y1="224.0" x2="625" y2="254.933" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="625" cy="254.933" r="7.5" />
+    <text x="650" y="438" text-anchor="middle">−1.10</text>
+    <line x1="650" y1="224.0" x2="650" y2="241.218" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="643" y="234.218" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="650" y="481" text-anchor="middle">−0.61</text>
+    <line x1="675" y1="224.0" x2="675" y2="199.113" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="675,190.113 684,206.113 666,206.113" />
+    <text x="650" y="524" text-anchor="middle">+0.89</text>
+    <text x="770" y="389" text-anchor="middle">512</text>
+    <line x1="745" y1="224.0" x2="745" y2="241.047" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="745" cy="241.047" r="7.5" />
+    <text x="770" y="438" text-anchor="middle">−0.61</text>
+    <line x1="770" y1="224.0" x2="770" y2="241.047" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="763" y="234.047" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="770" y="481" text-anchor="middle">−0.61</text>
+    <line x1="795" y1="224.0" x2="795" y2="158.396" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="795,149.396 804,165.396 786,165.396" />
+    <text x="770" y="524" text-anchor="middle">+2.34</text>
+    <text x="890" y="389" text-anchor="middle">1024</text>
+    <line x1="865" y1="224.0" x2="865" y2="289.796" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <circle cx="865" cy="289.796" r="7.5" />
+    <text x="890" y="438" text-anchor="middle">−2.35</text>
+    <line x1="890" y1="224.0" x2="890" y2="254.313" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <rect x="883" y="247.313" width="14" height="14" stroke="black" fill="white" stroke-width="2.5" />
+    <text x="890" y="481" text-anchor="middle">−1.08</text>
+    <line x1="915" y1="224.0" x2="915" y2="180.741" stroke="black" stroke-width="2.4" stroke-dasharray="none" />
+    <polygon points="915,171.741 924,187.741 906,187.741" />
+    <text x="890" y="524" text-anchor="middle">+1.54</text>
+  </g>
+</svg>

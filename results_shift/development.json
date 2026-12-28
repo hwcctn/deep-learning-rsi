@@ -1,0 +1,103 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "provenance": {
+    "code_lf_sha256": {
+      "shift.py": "dd370d8b62ebb272eb671b6cdfffca7e0627ee1c44928284e42a511bcdff82da",
+      "shift_data.py": "07756e984dbcaaab88c8d5247cb438fa5cc7e5ad88a3ca070557688bfb4717dc",
+      "quota.py": "903ef13bd6ab513c7f39703ce58134cfb59bb85012377f0c5aee2ccf1be0bed2",
+      "quota_policy.py": "19ba76535547f15917405f1a26740e9e0e5fdcbe3c9d7d5103d6daec523ce4fc",
+      "xor.py": "a64d68c9fd8ddf482c352112b74db3b3d2d63271b2226c84c22ae66baa49460c",
+      "xor_model.py": "fa03b93b92e51659234e65645048f152c087a8b33cce57b221cc76e2b9bf5fba",
+      "controller.py": "e7e08d519ea7717e795f9e100ae26d5bca0ab5716c175655cfd6810cbd490a73",
+      "model.py": "a136a8c9d886e97b1db52685ee85f91c289847cfed227b152156d4b728ef2e73",
+      "run.py": "17a9ce00a01d859a2957059a9edd811d319081c1721356b7258e5b6dac0bfea2"
+    },
+    "base_policies": "ad252023d17c079827a04c8d8b551055cffa264f7fa5abd742dc3147918a4e32",
+    "dev": [
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
+    ],
+    "held": [
+      400,
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409,
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429,
+      430,
+      431
+    ],
+    "block": 6,
+    "tasks": [
+      "xor",
+      "vote"
+    ],
+    "methods": [
+      "fixed4",
+      "raw",
+      "rate",
+      "refit"
+    ],
+    "sizes": [
+      128,
+      512,
+      1024
+    ],
+    "flip_pct": [
+      0,
+      20
+    ]
+  },
+  "sha256": {
+    "development.jsonl": "1fb2057cbeed5ebd0623a0f68c74bce1ebf7bb6437871b59dd9568f7b88cbef9",
+    "policies.json": "2dd4894e410b500b8762e99224a3fda521b443ef95110b65e41c8f9b9ab643eb",
+    "dev_cost.csv": "29233b647e7071310f49d82aa4bf0e631603257dd0265fe46234374c2807226c"
+  }
+}

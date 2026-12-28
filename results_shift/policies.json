@@ -1,0 +1,302 @@
+{
+  "base": {
+    "field": "best",
+    "threshold": 365,
+    "left": 8,
+    "right": 0
+  },
+  "history": [
+    {
+      "batch": 1,
+      "seeds": [
+        300,
+        301,
+        302,
+        303,
+        304,
+        305
+      ],
+      "rules": {
+        "128_0": {
+          "n": 108,
+          "field": "best",
+          "threshold": 92,
+          "left": 4,
+          "right": 0,
+          "gain": 343,
+          "constant": 4,
+          "constant_gain": 326
+        },
+        "128_20": {
+          "n": 108,
+          "field": "overlap",
+          "threshold": 116,
+          "left": 4,
+          "right": 8,
+          "gain": 174,
+          "constant": 4,
+          "constant_gain": 153
+        },
+        "512_0": {
+          "n": 108,
+          "field": null,
+          "threshold": null,
+          "left": 0,
+          "right": 0,
+          "gain": 1599,
+          "constant": 0,
+          "constant_gain": 1599
+        },
+        "512_20": {
+          "n": 108,
+          "field": "best",
+          "threshold": 320,
+          "left": 4,
+          "right": 0,
+          "gain": 1043,
+          "constant": 4,
+          "constant_gain": 934
+        },
+        "1024_0": {
+          "n": 108,
+          "field": "best",
+          "threshold": 704,
+          "left": 8,
+          "right": 0,
+          "gain": 2872,
+          "constant": 4,
+          "constant_gain": 2669
+        },
+        "1024_20": {
+          "n": 108,
+          "field": "best",
+          "threshold": 647,
+          "left": 4,
+          "right": 0,
+          "gain": 2134,
+          "constant": 4,
+          "constant_gain": 1858
+        }
+      }
+    },
+    {
+      "batch": 2,
+      "seeds": [
+        306,
+        307,
+        308,
+        309,
+        310,
+        311
+      ],
+      "rules": {
+        "128_0": {
+          "n": 216,
+          "field": "best",
+          "threshold": 97,
+          "left": 4,
+          "right": 0,
+          "gain": 495,
+          "constant": 4,
+          "constant_gain": 454
+        },
+        "128_20": {
+          "n": 216,
+          "field": "best",
+          "threshold": 84,
+          "left": 8,
+          "right": 0,
+          "gain": 269,
+          "constant": 4,
+          "constant_gain": 225
+        },
+        "512_0": {
+          "n": 216,
+          "field": "best",
+          "threshold": 365,
+          "left": 8,
+          "right": 0,
+          "gain": 2338,
+          "constant": 0,
+          "constant_gain": 1892
+        },
+        "512_20": {
+          "n": 216,
+          "field": "best",
+          "threshold": 328,
+          "left": 4,
+          "right": 0,
+          "gain": 1340,
+          "constant": 4,
+          "constant_gain": 1208
+        },
+        "1024_0": {
+          "n": 216,
+          "field": "overlap",
+          "threshold": 120,
+          "left": 8,
+          "right": 0,
+          "gain": 3926,
+          "constant": 4,
+          "constant_gain": 3471
+        },
+        "1024_20": {
+          "n": 216,
+          "field": "best",
+          "threshold": 653,
+          "left": 4,
+          "right": 0,
+          "gain": 2774,
+          "constant": 4,
+          "constant_gain": 2423
+        }
+      }
+    },
+    {
+      "batch": 3,
+      "seeds": [
+        312,
+        313,
+        314,
+        315,
+        316,
+        317
+      ],
+      "rules": {
+        "128_0": {
+          "n": 324,
+          "field": "best",
+          "threshold": 97,
+          "left": 4,
+          "right": 0,
+          "gain": 789,
+          "constant": 4,
+          "constant_gain": 743
+        },
+        "128_20": {
+          "n": 324,
+          "field": "best",
+          "threshold": 84,
+          "left": 8,
+          "right": 0,
+          "gain": 450,
+          "constant": 0,
+          "constant_gain": 384
+        },
+        "512_0": {
+          "n": 324,
+          "field": "best",
+          "threshold": 365,
+          "left": 8,
+          "right": 0,
+          "gain": 3650,
+          "constant": 8,
+          "constant_gain": 2856
+        },
+        "512_20": {
+          "n": 324,
+          "field": "best",
+          "threshold": 322,
+          "left": 8,
+          "right": 0,
+          "gain": 2282,
+          "constant": 4,
+          "constant_gain": 1913
+        },
+        "1024_0": {
+          "n": 324,
+          "field": "best",
+          "threshold": 735,
+          "left": 8,
+          "right": 0,
+          "gain": 7850,
+          "constant": 4,
+          "constant_gain": 6203
+        },
+        "1024_20": {
+          "n": 324,
+          "field": "best",
+          "threshold": 649,
+          "left": 4,
+          "right": 0,
+          "gain": 4416,
+          "constant": 4,
+          "constant_gain": 3977
+        }
+      }
+    },
+    {
+      "batch": 4,
+      "seeds": [
+        318,
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "rules": {
+        "128_0": {
+          "n": 432,
+          "field": "best",
+          "threshold": 94,
+          "left": 4,
+          "right": 0,
+          "gain": 1118,
+          "constant": 4,
+          "constant_gain": 1033
+        },
+        "128_20": {
+          "n": 432,
+          "field": "best",
+          "threshold": 83,
+          "left": 8,
+          "right": 0,
+          "gain": 662,
+          "constant": 4,
+          "constant_gain": 532
+        },
+        "512_0": {
+          "n": 432,
+          "field": "best",
+          "threshold": 354,
+          "left": 8,
+          "right": 0,
+          "gain": 5020,
+          "constant": 0,
+          "constant_gain": 4117
+        },
+        "512_20": {
+          "n": 432,
+          "field": "best",
+          "threshold": 320,
+          "left": 8,
+          "right": 0,
+          "gain": 3049,
+          "constant": 4,
+          "constant_gain": 2592
+        },
+        "1024_0": {
+          "n": 432,
+          "field": "best",
+          "threshold": 726,
+          "left": 8,
+          "right": 0,
+          "gain": 10617,
+          "constant": 4,
+          "constant_gain": 9168
+        },
+        "1024_20": {
+          "n": 432,
+          "field": "best",
+          "threshold": 647,
+          "left": 4,
+          "right": 0,
+          "gain": 5996,
+          "constant": 4,
+          "constant_gain": 5399
+        }
+      }
+    }
+  ]
+}
