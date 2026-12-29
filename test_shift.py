@@ -104,6 +104,7 @@ class ShiftTests(unittest.TestCase):
                 ("audit_quota.py", "results_quota"),
                 ("checkpoints.py", "results_quota", "--audit"),
                 ("audit_shift.py", "results_shift"),
+                ("audit_review.py", "results_review"),
             ])
 
     def test_refit_rejects_existing_folders(self):

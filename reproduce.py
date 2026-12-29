@@ -12,6 +12,7 @@ STUDIES = {
     "xor": ("xor.py", "results_xor", "audit_xor.py", "plot_xor.py", ("discovery.svg",)),
     "quota": ("quota.py", "results_quota", "audit_quota.py", "plot_quota.py", ("quota.svg",)),
     "shift": ("shift.py", "results_shift", "audit_shift.py", "plot_shift.py", ("shift.svg",)),
+    "review": ("review.py", "results_review", "audit_review.py", "plot_review.py", ("review.svg",)),
 }
 
 
@@ -36,7 +37,7 @@ def reproduce(study="all", out=None, workers=1):
                 call("checkpoints.py", original, "--audit")
             continue
         target = out / original
-        jobs = ["--workers", str(workers)] if name in ("xor", "quota", "shift") else []
+        jobs = ["--workers", str(workers)] if name in ("xor", "quota", "shift", "review") else []
         call(runner, "--out", target, *jobs)
         call(audit, original, *baseline, "--compare", target)
         if name == "quota":

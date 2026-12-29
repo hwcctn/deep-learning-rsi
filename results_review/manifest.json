@@ -1,0 +1,91 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "provenance": {
+    "code_lf_sha256": {
+      "review.py": "e2d3c790d8dd10b48627857b2cfeb16bd340304f0322d3a104ba81973314afa1",
+      "shift.py": "dd370d8b62ebb272eb671b6cdfffca7e0627ee1c44928284e42a511bcdff82da",
+      "shift_data.py": "07756e984dbcaaab88c8d5247cb438fa5cc7e5ad88a3ca070557688bfb4717dc",
+      "quota.py": "903ef13bd6ab513c7f39703ce58134cfb59bb85012377f0c5aee2ccf1be0bed2",
+      "quota_policy.py": "19ba76535547f15917405f1a26740e9e0e5fdcbe3c9d7d5103d6daec523ce4fc",
+      "xor.py": "a64d68c9fd8ddf482c352112b74db3b3d2d63271b2226c84c22ae66baa49460c",
+      "xor_model.py": "fa03b93b92e51659234e65645048f152c087a8b33cce57b221cc76e2b9bf5fba",
+      "controller.py": "e7e08d519ea7717e795f9e100ae26d5bca0ab5716c175655cfd6810cbd490a73",
+      "model.py": "a136a8c9d886e97b1db52685ee85f91c289847cfed227b152156d4b728ef2e73",
+      "run.py": "17a9ce00a01d859a2957059a9edd811d319081c1721356b7258e5b6dac0bfea2"
+    },
+    "base": {
+      "field": "best",
+      "threshold": 365,
+      "left": 8,
+      "right": 0
+    },
+    "source_policies": "ad252023d17c079827a04c8d8b551055cffa264f7fa5abd742dc3147918a4e32",
+    "seeds": [
+      500,
+      501,
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508,
+      509,
+      510,
+      511,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520,
+      521,
+      522,
+      523,
+      524,
+      525,
+      526,
+      527,
+      528,
+      529,
+      530,
+      531
+    ],
+    "tasks": [
+      "xor",
+      "vote"
+    ],
+    "flip_pct": [
+      0,
+      10,
+      20,
+      30
+    ],
+    "review_sizes": {
+      "raw": 0,
+      "repair64": 64,
+      "adjust16": 16,
+      "adjust64": 64,
+      "both64": 64,
+      "known": 0
+    }
+  },
+  "sha256": {
+    "checks.csv": "36815aa6aa5193d48f90fc7ae6679eb9119493688ada3361d77daeab724d0c71",
+    "rounds.csv": "770bf91d8800ab42351f3b11b6efd750142dc6bcc46f9898bdbec868fe2fd91e",
+    "cost.csv": "487135cbbbda152cd9fbb84d179ddc06c3442e2042fcaa5e75bebcdc62c02fe7",
+    "choices.json": "51d174694823fa4fccaf0aff02f4a46378de20af116e35ff31fc960f51c5637c",
+    "reviews.jsonl": "210630b0affaabe5aee13589a88cd4410f1067ba5ff24513fdd599d3e190c7b3",
+    "predictions.jsonl": "8e2737c045bf2e1670d2ad58fda37441c40082b9e39a30dd11500ea3aeb1ff4b",
+    "raw.jsonl": "4eda37ce425c879d6719a9d3afb55db6324f3f82cc2f84ed4790cc5dbb67ac84",
+    "repair64.jsonl": "ac965f3f26aefcec6d644583c4cb1a07175d2f12803a55c2874b642e32507971",
+    "adjust16.jsonl": "5e1dde8f511967e9371792b0ec34e581751b1f1ecddb50200eec9cfbb926475c",
+    "adjust64.jsonl": "cec26fe6c8d6b058c4f466058c7a84b7157b0ebf4b678dd61f0968f15854497a",
+    "both64.jsonl": "e2836f4d1151ba1887714adb862cf8084bc732789afc7f9c4e4cf5faf32d85ee",
+    "known.jsonl": "0de87fa382d306579f2860b022ba3627bd756adb5bc8bb5446544e628e06eb88"
+  }
+}
